@@ -84,7 +84,7 @@ window.siteCopy = {
     overview: 'Research overview', projectLink: 'Project website', codeLink: 'View code', ssrnLink: 'Read on SSRN', request: 'Request manuscript', pdf: 'Read paper', citation: 'Copy citation',
     connectLabel: 'ELSEWHERE', educationLabel: 'EDUCATION',
     education: 'Education',
-    contactEyebrow: 'GET IN TOUCH', contactHeading: 'Let’s talk research.', contactText: 'For conversations about quantitative research, trading, or working papers.',
+    contactEyebrow: 'GET IN TOUCH', contactHeading: 'Let’s discuss research.', contactText: 'For conversations about quantitative research, trading, or working papers.',
     copyEmail: 'Copy email address', copied: 'Copied to clipboard', copyFailed: 'Copy the text below:', close: 'Close',
     footer: 'Chaoyang Lin', updated: 'Updated September 2026', backTop: 'Back to top',
     menu: 'Open navigation', closeMenu: 'Close navigation', themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
