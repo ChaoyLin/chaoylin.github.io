@@ -59,7 +59,7 @@ window.siteData = {
       authors: 'Xu, Z., Liu, K., & Lin, C.',
       journal: { en: 'Journal of Dalian University of Technology (Social Sciences), 45(1).', zh: '《大连理工大学学报（社会科学版）》45(1)。' },
       citation: 'Xu, Z., Liu, K., & Lin, C. (2024). Evaluation of Agricultural High-Quality Development Level in New Era: From the Perspective of Supply and Demand Side. Journal of Dalian University of Technology (Social Sciences), 45(1).',
-      url: null, pdf: null
+      url: 'https://dlgd.cbpt.cnki.net/portal/journal/portal/client/paper/aabb4921b07125cd01a04204a559a42c', linkType: 'cnki', pdf: null
     },
     {
       id: 'triple-pressures', type: 'published', year: '2022', topic: { en: 'Applied economics', zh: '应用经济学' },
@@ -68,7 +68,7 @@ window.siteData = {
       authors: 'Xu, Z., Ji, C., Zhao, Z., & Lin, C.',
       journal: { en: 'East China Economic Management, 36(11), 9-16.', zh: '《华东经济管理》36(11)，9–16。' },
       citation: 'Xu, Z., Ji, C., Zhao, Z., & Lin, C. (2022). Economic Development Under Triple Pressures: Performance, Root, and Path. East China Economic Management, 36(11), 9-16.',
-      url: null, pdf: null
+      url: 'https://hdjj.cbpt.cnki.net/portal/journal/portal/client/paper/ffd5aa90c94c8fc51e9fc2cf0874cf07', linkType: 'cnki', pdf: null
     }
   ],
   education: [
@@ -89,7 +89,7 @@ window.siteCopy = {
     focusLabel: 'RESEARCH INTERESTS', focus1: 'Financial machine learning', focus2: 'Portfolio optimization', focus3: 'High-frequency data', focus4: 'Quantitative trading', focus5: 'Quantum inspired algorithms',
     papersHeading: 'Papers & research', papersSub: 'Working papers and publications.',
     all: 'All research', working: 'Working papers', published: 'Publications', workingLabel: 'Working paper', publishedLabel: 'Publication',
-    overview: 'Research overview', projectLink: 'Project website', codeLink: 'View code', ssrnLink: 'Read on SSRN', doiLink: 'View article', request: 'Request manuscript', pdf: 'Read paper', citation: 'Copy citation',
+    overview: 'Research overview', projectLink: 'Project website', codeLink: 'View code', ssrnLink: 'Read on SSRN', doiLink: 'View article', cnkiLink: 'View on CNKI', request: 'Request manuscript', pdf: 'Read paper', citation: 'Copy citation',
     connectLabel: 'ELSEWHERE', educationLabel: 'EDUCATION',
     education: 'Education',
     contactEyebrow: 'GET IN TOUCH', contactHeading: 'Let’s discuss research.', contactText: 'For conversations about quantitative research, trading, or working papers.',
@@ -109,7 +109,7 @@ window.siteCopy = {
     focusLabel: '研究方向', focus1: '金融机器学习', focus2: '投资组合优化', focus3: '高频数据', focus4: '量化交易', focus5: '量子启发式算法',
     papersHeading: '论文与研究', papersSub: '工作论文与已发表的研究成果。',
     all: '全部研究', working: '工作论文', published: '已发表论文', workingLabel: '工作论文', publishedLabel: '已发表',
-    overview: '研究概述', projectLink: '项目网站', codeLink: '查看代码', ssrnLink: '在 SSRN 阅读', doiLink: '查看论文', request: '索取论文', pdf: '阅读论文', citation: '复制引用',
+    overview: '研究概述', projectLink: '项目网站', codeLink: '查看代码', ssrnLink: '在 SSRN 阅读', doiLink: '查看论文', cnkiLink: '在知网查看', request: '索取论文', pdf: '阅读论文', citation: '复制引用',
     connectLabel: '更多链接', educationLabel: '教育背景',
     education: '教育背景',
     contactEyebrow: '联系我', contactHeading: '一起聊聊研究。', contactText: '欢迎交流量化研究、交易，或工作论文。',
