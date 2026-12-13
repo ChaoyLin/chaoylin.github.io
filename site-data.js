@@ -4,7 +4,7 @@ window.siteData = {
   github: 'https://github.com/ChaoyLin',
   linkedin: 'https://www.linkedin.com/in/chaoyang-lin-b88b89124/',
   scholar: 'https://scholar.google.com/citations?user=f6eQHnwAAAAJ&hl=en',
-  updated: '2026-09-05',
+  updated: '2026-12-13',
   papers: [
     {
       id: 'realized-variance', type: 'working', topic: { en: 'Financial machine learning', zh: '金融机器学习' },
@@ -45,6 +45,14 @@ window.siteData = {
     },
 
     {
+      id: 'right-model-wrong-risk', type: 'published', year: '2027', topic: { en: 'Financial risk management', zh: '金融风险管理' },
+      title: 'Right model, wrong risk',
+      authors: 'Lin, C.',
+      journal: { en: 'Finance Research Letters, 115, 111193.', zh: 'Finance Research Letters, 115, 111193。' },
+      citation: 'Lin, C. (2027). Right model, wrong risk. Finance Research Letters, 115, 111193. https://doi.org/10.1016/j.frl.2026.111193',
+      url: 'https://doi.org/10.1016/j.frl.2026.111193', linkType: 'doi', pdf: null
+    },
+    {
       id: 'agriculture', type: 'published', year: '2024', topic: { en: 'Applied economics', zh: '应用经济学' },
       title: 'Evaluation of Agricultural High-Quality Development Level in New Era', titleZh: '新时代农业高质量发展水平评价',
       subtitle: 'From the Perspective of Supply and Demand Side', subtitleZh: '基于供需两侧的视角',
@@ -81,12 +89,12 @@ window.siteCopy = {
     focusLabel: 'RESEARCH INTERESTS', focus1: 'Financial machine learning', focus2: 'Portfolio optimization', focus3: 'High-frequency data', focus4: 'Quantitative trading', focus5: 'Quantum inspired algorithms',
     papersHeading: 'Papers & research', papersSub: 'Working papers and publications.',
     all: 'All research', working: 'Working papers', published: 'Publications', workingLabel: 'Working paper', publishedLabel: 'Publication',
-    overview: 'Research overview', projectLink: 'Project website', codeLink: 'View code', ssrnLink: 'Read on SSRN', request: 'Request manuscript', pdf: 'Read paper', citation: 'Copy citation',
+    overview: 'Research overview', projectLink: 'Project website', codeLink: 'View code', ssrnLink: 'Read on SSRN', doiLink: 'View article', request: 'Request manuscript', pdf: 'Read paper', citation: 'Copy citation',
     connectLabel: 'ELSEWHERE', educationLabel: 'EDUCATION',
     education: 'Education',
     contactEyebrow: 'GET IN TOUCH', contactHeading: 'Let’s discuss research.', contactText: 'For conversations about quantitative research, trading, or working papers.',
     copyEmail: 'Copy email address', copied: 'Copied to clipboard', copyFailed: 'Copy the text below:', close: 'Close',
-    footer: 'Chaoyang Lin', updated: 'Updated September 2026', backTop: 'Back to top',
+    footer: 'Chaoyang Lin', updated: 'Updated December 2026', backTop: 'Back to top',
     menu: 'Open navigation', closeMenu: 'Close navigation', themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
     selection: 'research items', skip: 'Skip to content'
   },
@@ -101,12 +109,12 @@ window.siteCopy = {
     focusLabel: '研究方向', focus1: '金融机器学习', focus2: '投资组合优化', focus3: '高频数据', focus4: '量化交易', focus5: '量子启发式算法',
     papersHeading: '论文与研究', papersSub: '工作论文与已发表的研究成果。',
     all: '全部研究', working: '工作论文', published: '已发表论文', workingLabel: '工作论文', publishedLabel: '已发表',
-    overview: '研究概述', projectLink: '项目网站', codeLink: '查看代码', ssrnLink: '在 SSRN 阅读', request: '索取论文', pdf: '阅读论文', citation: '复制引用',
+    overview: '研究概述', projectLink: '项目网站', codeLink: '查看代码', ssrnLink: '在 SSRN 阅读', doiLink: '查看论文', request: '索取论文', pdf: '阅读论文', citation: '复制引用',
     connectLabel: '更多链接', educationLabel: '教育背景',
     education: '教育背景',
     contactEyebrow: '联系我', contactHeading: '一起聊聊研究。', contactText: '欢迎交流量化研究、交易，或工作论文。',
     copyEmail: '复制邮箱地址', copied: '已复制到剪贴板', copyFailed: '请复制下方内容：', close: '关闭',
-    footer: '林朝阳', updated: '更新于 2026 年 9 月', backTop: '返回顶部',
+    footer: '林朝阳', updated: '更新于 2026 年 12 月', backTop: '返回顶部',
     menu: '打开导航', closeMenu: '关闭导航', themeDark: '切换为深色主题', themeLight: '切换为浅色主题',
     selection: '项研究', skip: '跳转到正文'
   }

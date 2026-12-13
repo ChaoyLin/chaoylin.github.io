@@ -40,7 +40,7 @@
   function paperMarkup(paper, expanded) {
     let actions = '';
     if (paper.pdf) actions += link(paper.pdf, text('pdf'), 'file-text', true);
-    if (paper.url) actions += link(paper.url, text(paper.linkType === 'ssrn' ? 'ssrnLink' : paper.linkType === 'code' ? 'codeLink' : 'projectLink'), paper.linkType === 'code' ? 'code-2' : 'arrow-up-right', true);
+    if (paper.url) actions += link(paper.url, text(paper.linkType === 'ssrn' ? 'ssrnLink' : paper.linkType === 'doi' ? 'doiLink' : paper.linkType === 'code' ? 'codeLink' : 'projectLink'), paper.linkType === 'code' ? 'code-2' : 'arrow-up-right', true);
     if (paper.type === 'working' && !paper.pdf && !(paper.linkType === 'ssrn' && paper.url)) actions += link(requestUrl(paper), text('request'), 'mail');
     if (paper.citation) actions += '<button type="button" data-citation="' + escape(paper.id) + '">' + icon('copy') + '<span>' + escape(text('citation')) + '</span></button>';
     return '<article class="paper-item ' + (paper.type === 'published' ? 'published' : '') + '" aria-labelledby="paper-' + escape(paper.id) + '">' +
